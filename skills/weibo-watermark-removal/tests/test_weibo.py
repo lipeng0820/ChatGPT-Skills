@@ -9,7 +9,7 @@ from pathlib import Path
 import cv2
 import numpy as np
 
-SKILL = Path(__file__).resolve().parents[1] / "skills" / "weibo-watermark-removal"
+SKILL = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(SKILL / "scripts"))
 import clean
 import complex_scene

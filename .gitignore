@@ -20,3 +20,4 @@ review/
 *.sqlite*
 *.pem
 *.key
+/dist/
